@@ -10,6 +10,14 @@
       "icon": "keep.png"
     },
     {
+      "name": "keep-android",
+      "repo": "https://github.com/privkeyio/keep-android",
+      "ref": "main",
+      "path": ".",
+      "title": "Keep for Android",
+      "description": "FROST threshold signer and NIP-55 / NIP-46 Nostr signer for Android."
+    },
+    {
       "name": "keep-node",
       "repo": "https://github.com/privkeyio/keep-node",
       "ref": "main",
